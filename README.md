@@ -1,6 +1,6 @@
 ## Hi, I'm Aryan 👋
 
-Sophomore at UIC. I build things and run them on my own servers.
+Senior at UIC. I build things and run them on my own servers. All my work is on [git.aryansingh.cc](https://git.aryansingh.cc/aryansingh).
 
 ### Where my code lives now
 
